@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sukalyan Roy - Backend Engineer</title>
+<meta name="description" content="Sukalyan Roy builds backend systems for data that does not fit in memory and models that should not be trusted blindly. EEG infrastructure, deterministic AI systems, FastAPI, PostgreSQL, Redis. Kolkata, open to remote.">
+<meta name="author" content="Sukalyan Roy">
+<meta name="robots" content="index, follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self' 'sha256-pP5MwfJZWvCxkSS0iO9M4STcOUeW0jl58hfmJEgF9/Y='; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sukalyan2003.github.io/the-record/">
+
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Sukalyan Roy - Backend Engineer">
+<meta property="og:description" content="Models propose, deterministic code decides. EEG data infrastructure, deterministic AI systems, and the evidence for both.">
+<meta property="og:url" content="https://sukalyan2003.github.io/the-record/">
+<meta property="og:site_name" content="Sukalyan Roy">
+<meta property="og:image" content="https://sukalyan2003.github.io/the-record/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sukalyan Roy, Backend Engineer - Kolkata, open to remote">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="profile:first_name" content="Sukalyan">
+<meta property="profile:last_name" content="Roy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sukalyan Roy - Backend Engineer">
+<meta name="twitter:description" content="Models propose, deterministic code decides. EEG data infrastructure, deterministic AI systems, and the evidence for both.">
+<meta name="twitter:image" content="https://sukalyan2003.github.io/the-record/img/og-card.jpg">
+<meta name="twitter:image:alt" content="Sukalyan Roy, Backend Engineer - Kolkata, open to remote">
+
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=1">
+<script>try{var t=localStorage.getItem('the-record-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="alternate" type="application/rss+xml" title="Engineering Tales - Sukalyan Roy" href="https://sukalyanroy.hashnode.dev/rss.xml">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sukalyan2003.github.io/the-record/#website",
+      "url": "https://sukalyan2003.github.io/the-record/",
+      "name": "Sukalyan Roy",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://sukalyan2003.github.io/the-record/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://sukalyan2003.github.io/the-record/#page",
+      "url": "https://sukalyan2003.github.io/the-record/",
+      "name": "Sukalyan Roy - Backend Engineer",
+      "isPartOf": {
+        "@id": "https://sukalyan2003.github.io/the-record/#website"
+      },
+      "about": {
+        "@id": "https://sukalyan2003.github.io/the-record/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sukalyan2003.github.io/the-record/img/og-card.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sukalyan2003.github.io/the-record/#person",
+      "name": "Sukalyan Roy",
+      "givenName": "Sukalyan",
+      "familyName": "Roy",
+      "jobTitle": "Backend Engineer",
+      "description": "Backend Engineer working on EEG data infrastructure, distributed systems, and interpretable ML infrastructure. Smart India Hackathon 2023 National Finalist.",
+      "email": "mailto:sukalyanroyofficial@gmail.com",
+      "url": "https://sukalyan2003.github.io/the-record/",
+      "image": "https://sukalyan2003.github.io/the-record/img/og-card.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kolkata",
+        "addressRegion": "West Bengal",
+        "addressCountry": "IN"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Kolkata, India"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/sukalyan-roy-457040362/",
+        "https://github.com/Sukalyan2003",
+        "https://sukalyanroy.hashnode.dev/"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Netaji Subhash Engineering College",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "addressCountry": "IN"
+        }
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Avinya Neurotech",
+        "url": "https://www.avinyaneurotech.com/"
+      },
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Backend Engineer",
+        "occupationalCategory": "15-1252.00",
+        "skills": "Python, FastAPI, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes, Azure, distributed systems, EEG signal processing, interpretable machine learning"
+      },
+      "knowsAbout": [
+        "Backend Development",
+        "Distributed Systems",
+        "Python",
+        "FastAPI",
+        "Spring Boot",
+        "PostgreSQL",
+        "TimescaleDB",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "Machine Learning",
+        "PyTorch",
+        "scikit-learn",
+        "SHAP",
+        "EEG Signal Processing",
+        "System Design"
+      ],
+      "knowsLanguage": [
+        "English",
+        "Bengali",
+        "Hindi"
+      ],
+      "award": "Smart India Hackathon 2023 National Finalist",
+      "subjectOf": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Local-First RAG Chatbot",
+          "codeRepository": "https://github.com/Sukalyan2003/RAG-Chatbot",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Windowed EEG Benchmark",
+          "codeRepository": "https://github.com/Sukalyan2003/eeg-streaming-benchmark",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "MediPredict ML Microservice",
+          "codeRepository": "https://github.com/Sukalyan2003/ml-microservice",
+          "programmingLanguage": "Python"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Tempo Priority Assistant",
+          "codeRepository": "https://github.com/Sukalyan2003/Tempo",
+          "programmingLanguage": "TypeScript"
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Nand2Tetris Hardware Stack & Assembler",
+          "codeRepository": "https://github.com/Sukalyan2003/Nand2Tetris",
+          "programmingLanguage": "Python"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="sheet">
+    <div class="masthead__inner">
+      <div>
+        <h1 class="masthead__name">Sukalyan Roy</h1>
+      </div>
+      <figure class="portrait-figure">
+        <div class="portrait">
+          <picture class="portrait__plate portrait__plate--paper">
+            <source type="image/webp"
+                    srcset="img/portrait-halftone-240.webp 240w, img/portrait-halftone-440.webp 440w"
+                    sizes="(max-width: 900px) 120px, 220px">
+            <img src="img/portrait-halftone-440.png"
+                 srcset="img/portrait-halftone-240.png 240w, img/portrait-halftone-440.png 440w"
+                 sizes="(max-width: 900px) 120px, 220px"
+                 width="440" height="440" alt="Sukalyan Roy" fetchpriority="high" decoding="async">
+          </picture>
+          <picture class="portrait__plate portrait__plate--press">
+            <source type="image/webp"
+                    srcset="img/portrait-halftone-press-240.webp 240w, img/portrait-halftone-press-440.webp 440w"
+                    sizes="(max-width: 900px) 120px, 220px">
+            <img src="img/portrait-halftone-press-440.png"
+                 srcset="img/portrait-halftone-press-240.png 240w, img/portrait-halftone-press-440.png 440w"
+                 sizes="(max-width: 900px) 120px, 220px"
+                 width="440" height="440" alt="" aria-hidden="true" decoding="async">
+          </picture>
+          <picture class="portrait__colour">
+            <source srcset="img/portrait.avif" type="image/avif">
+            <source srcset="img/portrait.webp" type="image/webp">
+            <img src="img/portrait.jpg" width="440" height="440" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <figcaption class="portrait__caption">
+          <span class="on-hover">Hover to develop</span><span class="on-touch">Tap to develop</span>
+        </figcaption>
+      </figure>
+    </div>
+    <hr class="masthead__rule">
+    <div class="masthead__strap">
+      <p class="dateline">
+        <span>Kolkata, India</span><span>Backend Engineer</span><span>Open to remote</span>
+      </p>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+        <span class="theme-toggle__on" data-theme-label>Paper</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="sheet">
+
+    <!-- ================= 01 THE BRIEF ================= -->
+    <section class="section" id="brief" aria-labelledby="brief-title">
+      <div class="section__head">
+        <span class="section__numeral">01</span>
+        <h2 class="section__title" id="brief-title">The brief</h2>
+      </div>
+
+      <div class="brief">
+        <div class="brief__body">
+          <p class="standfirst">I build backend systems for data that does not fit in memory, and for models that should not be trusted blindly.</p>
+
+          <p>I did not set out to work on brains. I set out to work as a backend engineer, and the role that found me happened to involve EEG. What kept me there was the constraint. Clinical recordings are large enough that one careless query exhausts memory, windowed signal processing fails quietly rather than loudly, and the output is eventually read by someone making a decision about a patient. That domain does not tolerate the habits you can get away with elsewhere, and it rewrote how I build.</p>
+
+          <blockquote class="pull">Models propose. Deterministic code decides.</blockquote>
+
+          <p>In <a href="https://github.com/Sukalyan2003/Tempo" target="_blank" rel="noopener">Tempo</a>, a local model drafts task structure but a typed Python service owns every date and every schedule. In Premiere Assist, FFmpeg evidence feeds a resolver that writes the edit list; the model never runs a command. In my <a href="https://github.com/Sukalyan2003/RAG-Chatbot" target="_blank" rel="noopener">retrieval work</a>, search is hybrid and inspectable rather than a vector-store black box. Every time, I trade flexibility for behaviour I can reproduce and explain - which matters more when the output is a medical trace or an insurance premium than when it is a demo.</p>
+
+          <p>The same instinct governs how I work with people. I would rather over-communicate and put a decision on the record than assume everyone is carrying the same context implicitly. The expensive failures I have watched were rarely technical; they were two people each confident they had already agreed.</p>
+
+          <p>It is also why the numbers on this page arrive with their limits attached. My final-year project set out to predict insurance premiums and turned into a leakage audit once the offline accuracy looked too good to be honest. The EEG benchmark exists because windowed processing fails silently, so I measured it rather than assuming it was fine.</p>
+
+          <p>The habit I am actively working against is overengineering - building for a scale and a set of cases a system may never meet. Naming the failure mode has not cured it, but it has made me slower to reach for the abstraction.</p>
+
+          <p>Away from a keyboard I read, more than I do anything else.</p>
+        </div>
+
+        <aside class="brief__aside" aria-label="At a glance">
+          <div class="aside-list">
+            <div>
+              <span class="k">Currently</span>
+              <span class="v">Backend Developer, <a href="https://www.avinyaneurotech.com/" target="_blank" rel="noopener">Avinya Neurotech</a></span>
+            </div>
+            <div>
+              <span class="k">Based</span>
+              <span class="v">Kolkata, India - open to remote</span>
+            </div>
+            <div>
+              <span class="k">Works in</span>
+              <span class="v">Python, FastAPI, PostgreSQL, TimescaleDB, Redis, Docker, Azure</span>
+            </div>
+            <div>
+              <span class="k">Also</span>
+              <span class="v">Java, Spring Boot, C, TypeScript, PyTorch, scikit-learn, SHAP</span>
+            </div>
+            <div>
+              <span class="k">Writes at</span>
+              <span class="v"><a href="https://sukalyanroy.hashnode.dev/" target="_blank" rel="me noopener">Engineering Tales</a></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 02 SELECTED WORK ================= -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <span class="section__numeral">02</span>
+        <h2 class="section__title" id="work-title">Selected work</h2>
+        <span class="section__note">Six projects · strongest first</span>
+      </div>
+
+      <div class="entries">
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Production backend · Avinya Neurotech</span>
+            <h3 class="entry__title">Cloud EEG Ingestion &amp; Analysis Platform</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Medical EEG workflows needed reliable ingestion, analysis, exports, and real-time review for large datasets without exhausting memory.</span></div>
+              <div><span class="k">Built</span><span class="v">A five-service platform with 50+ APIs. PostgreSQL and TimescaleDB for structured state, Redis for coordination and job queues, Azure Blob Storage for large files, async jobs for analysis and export, and a bounded streaming path for live review.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">Moved heavy analysis out of the request path, chose object storage over local disk, and balanced real-time latency against batch frequency-band analysis and EDF+/PDF export jobs.</span></div>
+              <div><span class="k">Evidence</span><span class="v">Added bounded time-window streaming with stale-request cancellation. Profiling reduced first-chunk latency to 783&nbsp;ms p50 and server send time to roughly 12&nbsp;ms.</span></div>
+            </div>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">TimescaleDB</span><span class="tag">Redis</span><span class="tag">Azure Blob</span><span class="tag">WebSockets</span></div>
+            <div class="entry__links"><a href="https://www.avinyaneurotech.com/" target="_blank" rel="noopener">Company context</a></div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">Status</span><span class="rail-val rail-val--plain">In production</span></div>
+            <div class="rail__item"><span class="rail-key">Scale</span><span class="rail-val">5 services · 50+ APIs</span></div>
+            <div class="rail__item"><span class="rail-key">First chunk</span><span class="rail-val">783 ms p50</span></div>
+            <div class="rail__item"><span class="rail-key">Server send</span><span class="rail-val">~12 ms</span></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Final-year project · research study</span>
+            <h3 class="entry__title">MediPredict Insurance Premium ML Platform</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Serve quote-time insurance premium predictions while explaining model behaviour and avoiding misleading offline accuracy.</span></div>
+              <div><span class="k">Built</span><span class="v">A React frontend and Spring Boot backend calling an independently built FastAPI ML microservice, with typed prediction schemas, artifact-driven model loading, health and readiness endpoints, and Docker deployment.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">Separated quote-time prediction from renewal-time signals, rejected temporally leaked features such as realised annual medical cost for new applicants, and favoured interpretable histogram gradient boosting over heavier but misleading alternatives.</span></div>
+              <div><span class="k">Evidence</span><span class="v">An unpublished research study that exposed target leakage, added SHAP and permutation explanation payloads, and documented fairness, reproducibility, and cross-dataset leakage checks.</span></div>
+            </div>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">scikit-learn</span><span class="tag">SHAP</span><span class="tag">Docker</span></div>
+            <div class="entry__links"><a href="https://github.com/Sukalyan2003/ml-microservice" target="_blank" rel="noopener">View ML service</a></div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">Finding</span><span class="rail-val">Target leakage</span></div>
+            <div class="rail__item"><span class="rail-key">Interpretability</span><span class="rail-val">SHAP + permutation</span></div>
+            <div class="rail__item"><span class="rail-key">Model</span><span class="rail-val rail-val--plain">Histogram GBM</span></div>
+            <div class="rail__item"><span class="rail-key">Status</span><span class="rail-val rail-val--plain">Study unpublished</span></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Signal-processing research</span>
+            <h3 class="entry__title">Windowed EEG Benchmark</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Identify silent correctness failures when standard EEG signal processing is applied window by window rather than to a whole recording.</span></div>
+              <div><span class="k">Built</span><span class="v">Reproducible NumPy, SciPy and MNE experiments comparing overlap-add, safe-window scheduling, edge policies, and bandpower equivalence.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">Correctness and directly timed per-window latency take priority over broad framework throughput claims.</span></div>
+              <div><span class="k">Evidence</span><span class="v">Worst p95 filter-plus-feature latency was 6.46&nbsp;ms on 8-channel CHB-MIT and 1.63&nbsp;ms on 2-channel Sleep-EDF.</span></div>
+            </div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">SciPy</span><span class="tag">MNE</span><span class="tag">EDF</span></div>
+            <div class="entry__links"><a href="https://github.com/Sukalyan2003/eeg-streaming-benchmark" target="_blank" rel="noopener">View repo</a></div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">p95 · 8ch CHB-MIT</span><span class="rail-val">6.46 ms</span></div>
+            <div class="rail__item"><span class="rail-key">p95 · 2ch Sleep-EDF</span><span class="rail-val">1.63 ms</span></div>
+            <div class="rail__item"><span class="rail-key">Method</span><span class="rail-val rail-val--plain">Directly timed</span></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Retrieval infrastructure</span>
+            <h3 class="entry__title">Local-First RAG Chatbot</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Search private documents locally while keeping retrieval behaviour inspectable across UI, CLI, and programmatic clients.</span></div>
+              <div><span class="k">Built</span><span class="v">FAISS dense search and BM25 sparse search fused with reciprocal rank fusion. SQLite retains metadata; an MCP server exposes structured access.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">The local store favours inspectability and one-writer simplicity over distributed scale.</span></div>
+              <div><span class="k">Evidence</span><span class="v">On a fixed synthetic regression set, hybrid search held Hit Rate@3 at 1.000 and improved MRR from 0.972 to 1.000. This is a regression guard, not a general quality benchmark.</span></div>
+            </div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">SQLite</span><span class="tag">MCP</span><span class="tag">Ollama</span></div>
+            <div class="entry__links">
+              <a href="https://github.com/Sukalyan2003/RAG-Chatbot" target="_blank" rel="noopener">View repo</a>
+              <a href="https://sukalyanroy.hashnode.dev/adding-rank-fusion-to-my-rag-retrieval-logic" target="_blank" rel="noopener">Read the write-up</a>
+            </div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">Hit Rate@3</span><span class="rail-val">1.000</span></div>
+            <div class="rail__item"><span class="rail-key">MRR</span><span class="rail-val">0.972 → 1.000</span></div>
+            <div class="rail__item"><span class="rail-key">Regression set</span><span class="rail-val rail-val--plain">18 queries, fixed</span></div>
+            <div class="rail__item"><span class="rail-key">Caveat</span><span class="rail-val rail-val--plain">Not a general benchmark</span></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Local-first productivity</span>
+            <h3 class="entry__title">Tempo Priority Assistant</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Convert loosely written tasks into a feasible daily plan without giving a language model control over dates, files, or external actions.</span></div>
+              <div><span class="k">Built</span><span class="v">React and Express orchestrate schema-constrained local Ollama output while a typed Python service owns relative-date reconciliation and scheduling.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">Serialised inference protects limited VRAM. Deterministic tools and explicit capability boundaries reduce flexibility in exchange for inspectable behaviour.</span></div>
+              <div><span class="k">Evidence</span><span class="v">Locked Node and Python suites exercise scheduling, queue cancellation, provider failures, tool policy, and browser-local persistence in CI.</span></div>
+            </div>
+            <div class="tags"><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Express</span><span class="tag">Python</span><span class="tag">Ollama</span></div>
+            <div class="entry__links"><a href="https://github.com/Sukalyan2003/Tempo" target="_blank" rel="noopener">View repo</a></div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">Model authority</span><span class="rail-val">None over dates</span></div>
+            <div class="rail__item"><span class="rail-key">Scheduling</span><span class="rail-val rail-val--plain">Deterministic, typed</span></div>
+            <div class="rail__item"><span class="rail-key">Tests</span><span class="rail-val rail-val--plain">Node + Python, in CI</span></div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry__body">
+            <span class="entry__kicker">Systems fundamentals</span>
+            <h3 class="entry__title">Nand2Tetris Hardware Stack &amp; Two-Pass Assembler</h3>
+            <div class="facets">
+              <div><span class="k">Problem</span><span class="v">Build a small computer from first principles and translate Hack assembly into executable 16-bit machine code.</span></div>
+              <div><span class="k">Built</span><span class="v">HDL logic gates, an ALU, memory hierarchy, program counter and memory-mapped I/O, plus a Python assembler split into parser, code-generation, symbol-table and orchestration modules.</span></div>
+              <div><span class="k">Tradeoff</span><span class="v">Explicit translation tables and a two-pass algorithm for correctness and readability. Chose Python over the tutorial's C++ to avoid copying and keep the implementation inspectable.</span></div>
+              <div><span class="k">Evidence</span><span class="v">Built through the hardware portion, reached 16K memory, implemented an ALU capable of 18 operations via 6 control bits, and generated <code>.hack</code> binaries from <code>.asm</code> programs.</span></div>
+            </div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">HDL</span><span class="tag">Assembly</span><span class="tag">Computer Architecture</span></div>
+            <div class="entry__links">
+              <a href="https://sukalyanroy.hashnode.dev/nand2tetris-part-1-hardware" target="_blank" rel="noopener">Read the write-up</a>
+              <a href="https://github.com/Sukalyan2003/Nand2Tetris" target="_blank" rel="noopener">View repo</a>
+            </div>
+          </div>
+          <div class="rail">
+            <div class="rail__item"><span class="rail-key">Span</span><span class="rail-val">NAND → assembler</span></div>
+            <div class="rail__item"><span class="rail-key">ALU</span><span class="rail-val">18 ops · 6 control bits</span></div>
+            <div class="rail__item"><span class="rail-key">Memory</span><span class="rail-val">16K</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= 03 ALSO BUILT ================= -->
+    <section class="section" id="also" aria-labelledby="also-title">
+      <div class="section__head">
+        <span class="section__numeral">03</span>
+        <h2 class="section__title" id="also-title">Also built</h2>
+        <span class="section__note">Same rule, smaller systems</span>
+      </div>
+
+      <div class="briefs">
+        <article class="brief-item">
+          <h3>Premiere Assist CLI</h3>
+          <p>Turns local media analysis into a reviewable edit plan. FFmpeg evidence feeds validated candidate IDs into a deterministic resolver that emits a canonical decision list and a Premiere delivery package - the model never executes a command. Has produced importable packages in manual use; editorial-quality evaluation remains.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FFmpeg</span><span class="tag">Premiere XML</span><span class="tag">EDL</span><span class="tag">Pytest</span></div>
+          <p class="entry__note">Private repository</p>
+        </article>
+
+        <article class="brief-item">
+          <h3>NewsTrellis Evidence Organizer</h3>
+          <p>Turns fragmented feeds into a finite daily reading workflow while retaining source, collection and correction evidence. Approval-gated RSS/Atom ingestion with SSRF-safe validation, deduplication, event grouping and deterministic digests. Passes 145 tests; the interface still needs usability work.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">RSS/Atom</span><span class="tag">Pytest</span></div>
+          <p class="entry__note">Private repository · 145 tests</p>
+        </article>
+
+        <article class="brief-item">
+          <h3>Internal RAG Knowledge Assistant</h3>
+          <p>Built during the Aecho AI internship. A Python ingestion pipeline over 300+ pages of internal documentation with a retrieval-first answer flow, a Streamlit interface, and local LM Studio inference, so sensitive material never left the building. Cut routine lookup from minutes to seconds.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Streamlit</span><span class="tag">LM Studio</span></div>
+          <p class="entry__note">Internal work · not public</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 04 DISPATCHES ================= -->
+    <section class="section" id="dispatches" aria-labelledby="dispatches-title">
+      <div class="section__head">
+        <span class="section__numeral">04</span>
+        <h2 class="section__title" id="dispatches-title">Dispatches</h2>
+        <span class="section__note">Synced from the feed, fortnightly</span>
+      </div>
+
+      <p class="section__intro">A technical lab notebook at <a href="https://sukalyanroy.hashnode.dev/" target="_blank" rel="me noopener">Engineering Tales</a> - broken assumptions, design choices, implementation details, and next steps.</p>
+
+      <!-- WRITING:START (generated by scripts/update_writing.py - do not edit by hand) -->
+      <div class="dispatches">
+        <article class="dispatch">
+          <div class="dispatch__date">
+            <time datetime="2026-08-08">8 Aug 2026</time>
+          </div>
+          <div>
+            <h3><a href="https://sukalyanroy.hashnode.dev/discovering-rags-4-project-updates-all-the-way" target="_blank" rel="noopener">Discovering RAGs 4: Project updates all the way</a></h3>
+            <p>So far, we have covered a lot of the project. All the conceptual basics, going from the bare-bones structure of the project and right into features such as RRF.</p>
+            <div class="dispatch__meta">
+            <div class="tags"><span class="tag">RAG</span><span class="tag">devlog</span></div>
+              <a class="more" href="https://sukalyanroy.hashnode.dev/discovering-rags-4-project-updates-all-the-way" target="_blank" rel="noopener">Read</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dispatch">
+          <div class="dispatch__date">
+            <time datetime="2026-07-30">30 Jul 2026</time>
+          </div>
+          <div>
+            <h3><a href="https://sukalyanroy.hashnode.dev/history-of-computer-science-in-india-part-2" target="_blank" rel="noopener">History of computer science in india Part 2</a></h3>
+            <p>This series explores foundational Indian computing contributions that are often omitted from standard curricula.</p>
+            <div class="dispatch__meta">
+            <div class="tags"><span class="tag">Computer Science</span><span class="tag">history-of-computing</span></div>
+              <a class="more" href="https://sukalyanroy.hashnode.dev/history-of-computer-science-in-india-part-2" target="_blank" rel="noopener">Read</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dispatch">
+          <div class="dispatch__date">
+            <time datetime="2026-07-18">18 Jul 2026</time>
+          </div>
+          <div>
+            <h3><a href="https://sukalyanroy.hashnode.dev/vibecoding-hackathons" target="_blank" rel="noopener">Vibecoding Hackathons?</a></h3>
+            <p>I entered a vibecoding hackathon and somehow ended up using one AI to tell another AI how to build the app. This parody of software development is unfortunately the truth.</p>
+            <div class="dispatch__meta">
+            <div class="tags"><span class="tag">AI</span><span class="tag">vibe coding</span></div>
+              <a class="more" href="https://sukalyanroy.hashnode.dev/vibecoding-hackathons" target="_blank" rel="noopener">Read</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dispatch">
+          <div class="dispatch__date">
+            <time datetime="2026-07-11">11 Jul 2026</time>
+          </div>
+          <div>
+            <h3><a href="https://sukalyanroy.hashnode.dev/one-model-is-the-new-n-1" target="_blank" rel="noopener">One Model Is the New n=1</a></h3>
+            <p>In the first eval, the conclusion was annoying but useful. At the frontier, it did not make the model meaningfully smarter.</p>
+            <div class="dispatch__meta">
+            <div class="tags"><span class="tag">RAG</span><span class="tag">mcp</span></div>
+              <a class="more" href="https://sukalyanroy.hashnode.dev/one-model-is-the-new-n-1" target="_blank" rel="noopener">Read</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <!-- WRITING:END -->
+
+      <p><a class="more-link" href="https://sukalyanroy.hashnode.dev/" target="_blank" rel="me noopener">All dispatches</a></p>
+    </section>
+
+    <!-- ================= 05 THE RECORD ================= -->
+    <section class="section" id="record" aria-labelledby="record-title">
+      <div class="section__head">
+        <span class="section__numeral">05</span>
+        <h2 class="section__title" id="record-title">The record</h2>
+      </div>
+
+      <div class="record">
+        <div class="record__row">
+          <div class="record__when">Jun 2025 - present</div>
+          <div class="record__what">
+            <h3>Backend Developer</h3>
+            <span class="record__where"><a href="https://www.avinyaneurotech.com/" target="_blank" rel="noopener">Avinya Neurotech</a> · Kolkata</span>
+            <p>Reworked a five-service FastAPI platform with 50+ endpoints for EEG ingestion, analysis, export and visualisation. Designed TimescaleDB storage, bounded WebSocket streaming with stale-request cancellation, Redis-backed job queues and Azure Blob workflows. Contributed bandpower, aEEG/qEEG, filter-parity and Linux support to a separate cross-platform desktop viewer.</p>
+          </div>
+        </div>
+
+        <div class="record__row">
+          <div class="record__when">Nov 2024 - Jan 2025</div>
+          <div class="record__what">
+            <h3>Tech Development Intern</h3>
+            <span class="record__where">Aecho AI</span>
+            <p>Built a privacy-conscious RAG assistant over 300+ pages of internal documentation using Python, Streamlit and local LM Studio inference, so sensitive knowledge stayed off hosted APIs while routine lookup dropped from minutes to seconds.</p>
+          </div>
+        </div>
+
+        <div class="record__row">
+          <div class="record__when">Graduated 2026</div>
+          <div class="record__what">
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <span class="record__where">Netaji Subhash Engineering College, Kolkata · MAKAUT</span>
+            <p>CGPA 8.0/10.0. Final-year project: MediPredict - medical-insurance premium modelling with an independently built ML microservice and a leakage-aware interpretability study.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 CREDENTIALS ================= -->
+    <section class="section" id="credentials" aria-labelledby="credentials-title">
+      <div class="section__head">
+        <span class="section__numeral">06</span>
+        <h2 class="section__title" id="credentials-title">Credentials</h2>
+        <span class="section__note">Supporting signals</span>
+      </div>
+
+      <div class="creds">
+        <article class="cred">
+          <h3><a href="https://drive.google.com/file/d/19_Ww1V-FoHvupU37yqUPH1nFiK-SgEyK/view?usp=sharing" target="_blank" rel="noopener">Smart India Hackathon 2023</a></h3>
+          <p>National Finalist, Government of India. CodeRedX team; built the AI chatbot model for a mental-health assistant using TensorFlow with Flutter/Firebase integration.</p>
+        </article>
+
+        <article class="cred">
+          <h3>Harvard CS50 track</h3>
+          <p>CS50x, CS50 Cybersecurity and CS50 AI - C, SQL, Python, networking, security, transformers, and project-based problem solving. 2023-2026.</p>
+          <div class="cred__links">
+            <a href="https://certificates.cs50.io/58941d2e-c300-4cbc-a45f-38301180463c.pdf?size=letter" target="_blank" rel="noopener">Core</a>
+            <a href="https://cs50.harvard.edu/certificates/7070c121-ec8b-4290-baba-7d29764c5bbb" target="_blank" rel="noopener">Cybersecurity</a>
+            <a href="https://certificates.cs50.io/94fa3516-9bc1-42b7-9e00-82d1d3dcc6a2.pdf" target="_blank" rel="noopener">AI</a>
+          </div>
+        </article>
+
+        <article class="cred">
+          <h3><a href="https://coursera.org/share/9d72a12685ad3a91dd8515ab64cf4b84" target="_blank" rel="noopener">Google Project Management</a></h3>
+          <p>Professional Certificate, 2025. Agile delivery, stakeholder communication, and GenAI-assisted project workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="contact__lead" id="contact-title">If you are building something where correctness matters more than demo speed, I would like to hear about it.</h2>
+      <div class="contact__links">
+        <a href="mailto:sukalyanroyofficial@gmail.com">sukalyanroyofficial@gmail.com</a>
+        <a href="assets/Sukalyan_Roy_Public_CV.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        <a href="https://github.com/Sukalyan2003" target="_blank" rel="me noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sukalyan-roy-457040362/" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="https://sukalyanroy.hashnode.dev/" target="_blank" rel="me noopener">Engineering Tales</a>
+      </div>
+
+      <div class="folio">
+        <span>Sukalyan Roy</span>
+        <span>Kolkata, India</span>
+        <span><a href="https://github.com/Sukalyan2003" target="_blank" rel="me noopener">Source</a></span>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
