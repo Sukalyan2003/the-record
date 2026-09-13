@@ -6,7 +6,11 @@
    Three rules that must not be broken:
      1. No box-shadow, no backdrop-filter. Print has no z-axis.
      2. No border-radius. The `rounded` scale has one token and it is 0.
-     3. `signal` red appears in five places only. See design.md > Colors.
+     3. `signal` red appears only where design.md > Colors permits it: section
+        numerals, evidence-rail metric values, link hover, the Dispatches
+        updated marker, the masthead rule, and - added with the standing head
+        and the technical diagrams - masthead evidence figures and diagram
+        metric labels. Both of those are evidence rails in another form.
    ========================================================================== */
 
 /* Font faces are linked from the HTML *before* this file, not @imported:
@@ -90,7 +94,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
-  scroll-padding-top: var(--sp-lg);
+  /* Clears the sticky contents bar so an anchored section head is not hidden. */
+  scroll-padding-top: 60px;
 }
 
 body {
@@ -984,4 +989,268 @@ p.entry__note,
   letter-spacing: 0.08em;
   margin-top: var(--sp-lg);
   text-transform: uppercase;
+}
+
+
+/* --------------------------------------------------------------------------
+   Standing head - the identity block a recruiter reads in ten seconds.
+   Role, stack, evidence and the four links, all above the fold, all in the
+   masthead's own voice: mono, tracked, hairline-separated. No buttons.
+   -------------------------------------------------------------------------- */
+.masthead__role {
+  color: var(--ink-muted);
+  font-family: var(--serif);
+  font-size: clamp(1rem, 1.9vw, 1.28rem);
+  font-variation-settings: 'opsz' 24;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  line-height: 1.3;
+  margin-top: var(--sp-sm);
+}
+
+.standing {
+  border-top: 1px solid var(--rule);
+  margin-top: var(--sp-md);
+  padding-top: var(--sp-md);
+}
+
+.standing__line {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-xs) var(--sp-md);
+  margin-bottom: var(--sp-sm);
+}
+
+.standing__k {
+  color: var(--ink-faint);
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  min-width: 8.5em;
+  text-transform: uppercase;
+}
+
+.standing__v {
+  color: var(--ink-muted);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+/* Evidence figures. The same role as a rail metric, so the same colour. */
+.ev {
+  color: var(--signal);
+  font-weight: 600;
+}
+
+.standing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  margin-top: var(--sp-md);
+}
+
+.action {
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 7px 12px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: border-color 140ms linear, color 140ms linear;
+}
+
+.action:hover,
+.action:focus-visible {
+  border-color: var(--ink);
+  color: var(--signal);
+}
+
+/* --------------------------------------------------------------------------
+   Contents - the running head. A newspaper's index strip, not a nav bar.
+   Sticks under the masthead so the sections stay reachable while reading.
+   -------------------------------------------------------------------------- */
+.contents {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule-strong);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.contents__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--sp-lg);
+  margin: 0;
+  padding: var(--sp-sm) 0;
+}
+
+.contents__list a {
+  color: var(--ink-muted);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.contents__list a:hover,
+.contents__list a:focus-visible {
+  color: var(--signal);
+}
+
+/* Set by main.js as sections pass under the strip; absent without JavaScript. */
+.contents__list a.is-current {
+  border-bottom: 2px solid var(--signal);
+  color: var(--ink);
+  padding-bottom: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Diagrams - drawn in the page's own two colours, from repository facts only.
+   Every figure is inspectable: hairlines, mono labels, no fills but the one
+   scale bar, and no component that does not exist in the system it describes.
+   -------------------------------------------------------------------------- */
+.diagram {
+  border-top: 1px solid var(--rule);
+  margin-top: var(--sp-lg);
+  padding-top: var(--sp-md);
+}
+
+/* Below ~700px the drawing scrolls sideways rather than shrinking its labels
+   into illegibility. Diagrams are the one element allowed to do this. */
+.diagram__scroll {
+  overflow-x: auto;
+}
+
+.dg {
+  display: block;
+  height: auto;
+  min-width: 620px;
+  width: 100%;
+}
+
+.diagram__cap {
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  margin-top: var(--sp-sm);
+}
+
+.dg-box,
+.dg-track,
+.dg-group {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.dg-group {
+  stroke: var(--ink-muted);
+}
+
+.dg-group-dash {
+  fill: none;
+  stroke: var(--rule);
+  stroke-dasharray: 4 4;
+  stroke-width: 1;
+}
+
+.dg-fill {
+  fill: var(--signal-wash);
+  stroke: var(--signal);
+  stroke-width: 1;
+}
+
+.dg-line {
+  fill: none;
+  stroke: var(--ink-muted);
+  stroke-width: 1;
+}
+
+.dg-dash {
+  fill: none;
+  stroke: var(--ink-muted);
+  stroke-dasharray: 3 3;
+  stroke-width: 1;
+}
+
+.dg-head {
+  fill: var(--ink-muted);
+  stroke: none;
+}
+
+.dg-t {
+  fill: var(--ink);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dg-e,
+.dg-n {
+  fill: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 8.5px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+}
+
+.dg-h {
+  fill: var(--ink-muted);
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* A diagram metric is a rail metric that happens to sit inside a drawing. */
+.dg-m {
+  fill: var(--signal);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .standing__k {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .contents__list {
+    gap: 0 var(--sp-md);
+  }
+
+  .action {
+    font-size: 0.62rem;
+    padding: 6px 9px;
+  }
+}
+
+@media print {
+  .contents,
+  .standing__actions {
+    display: none;
+  }
+
+  .dg {
+    min-width: 0;
+  }
 }

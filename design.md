@@ -176,13 +176,19 @@ pure white ground would read as "default web page" and lose the whole premise. `
 paper and never reads as pure black. `ink-muted` carries datelines and secondary copy;
 `ink-faint` carries captions and metadata only, never anything load-bearing.
 
-**Accent.** `signal` `#C4351F` is a printer's red. It is permitted in exactly five places:
+**Accent.** `signal` `#C4351F` is a printer's red. It is permitted in exactly seven places:
 
 1. Section numerals (`01`, `02`, …)
 2. Metric values in an article's evidence rail (`783ms p50`)
 3. Link hover
 4. The "updated" marker on the auto-synced Dispatches section
 5. The masthead's single rule accent
+6. Evidence figures in the standing head (`5 services`, `783 ms p50 first chunk`)
+7. Metric labels inside a technical diagram (`95.8 MB → 0.39 MB`)
+
+The last two were added with the standing head and the diagrams. Both are the
+evidence rail in another form - a measured number, stated once - which is the
+rule the accent has always followed. They are not licence to widen it further.
 
 It is **forbidden** everywhere else - no red buttons, no red headings, no red borders.
 The scarcity is what makes it read as editorial rather than decorative.
@@ -256,8 +262,21 @@ always off-balance because the content decides the column widths.
 └─────────────────────────────────────────────────────────────┘
 ```
 
-**Structure.** Masthead → 01 The Brief → 02 Selected Work → 03 Also Built → 04 Dispatches
-→ 05 The Record (experience + education) → 06 Credentials → Contact.
+**Structure.** Masthead → standing head → contents strip → 01 The Brief → 02 Selected Work
+→ 03 Also Built → 04 Dispatches → 05 The Record (experience + education) → 06 Credentials
+→ Contact.
+
+**The standing head** sits directly under the nameplate and answers the ten-second
+question before the essay starts: role, stack, evidence, and the four links a recruiter
+actually clicks (résumé, work, GitHub, LinkedIn). It is set in the masthead's own voice -
+mono, tracked, hairline-separated, square-bordered actions - so it reads as a newspaper's
+standing information block rather than a hero section with buttons. The narrative in
+The Brief is unchanged and follows it; nothing was cut to make room.
+
+**The contents strip** is the running head: a sticky mono index of the sections, one line,
+1px rule under, no background panel. It exists because the page is long and a reader who
+will not read the essay still needs to reach Work and Contact. JavaScript marks the current
+section; without JavaScript it is still six working anchors.
 
 **The evidence rail** is the layout's signature. Every case study puts its prose in the
 wide left column and its *numbers* in a narrow monospace right rail. A skimmer reads only
@@ -273,6 +292,25 @@ is the single most recognisable generated-portfolio artefact, and this design ha
 horizontal monospace strip, never into a card. Body measure holds at `66ch` throughout.
 The grid is CSS Grid with explicit `grid-template-columns`; a bare `display: grid` is a
 known past bug and is prohibited.
+
+## Diagrams
+
+Four case studies carry one inline SVG each: the EEG platform's data flow, the benchmark's
+measured latency against its budget, the retrieval fan-out and fusion, and the ownership
+boundary around the MediPredict service. They exist so a technical reader has something to
+inspect, not to decorate the page.
+
+They are drawn in the page's own materials - hairline strokes, square boxes, mono labels,
+`signal` only on a measured number - so they read as printed schematics rather than as
+screenshots. There are no fills except the one scale bar, no shadows, and no rounded corners.
+
+**Every component in a diagram must exist in the system it describes.** The service names,
+the queue, the storage split and the stages of the inference path are taken from the
+repositories, not invented to balance a drawing. If a component would make a diagram look
+better and is not in the code, it does not go in.
+
+Below roughly 700px a diagram scrolls sideways inside `.diagram__scroll` rather than shrinking
+its labels into illegibility. Diagrams are the only element on the page permitted to do this.
 
 ## Elevation & Depth
 
@@ -316,6 +354,10 @@ the medium revealing itself rather than an arbitrary animation.
 | `portrait` | Halftone photo | Crossfade to colour on hover/focus/tap. |
 | `dispatch` | Blog post entry | Title, dateline, feed excerpt, topic tags. Auto-synced. |
 | `theme-toggle` | Paper / Press | Text control (`PAPER` / `PRESS`), not an icon or a switch. |
+| `standing` | Role, stack, evidence | Mono, under the nameplate. Evidence figures in `signal`. |
+| `action` | Résumé / Work / GitHub / LinkedIn | Square 1px box, mono uppercase. Never a filled button. |
+| `contents` | Running head | Sticky mono index strip, 1px rule. Current section underlined in `signal`. |
+| `diagram` | Inline SVG schematic | Hairlines and mono labels only. Scrolls sideways on narrow screens. |
 
 ## Do's and Don'ts
 
@@ -346,6 +388,7 @@ the medium revealing itself rather than an arbitrary animation.
 - No scroll-triggered fade-and-rise on every section.
 - No stock photography, no illustrations, no 3D blobs.
 - No fake metrics, no invented testimonials, no "years of experience" counters.
+- No diagram component that does not exist in the repository it describes.
 - Never claim a repository link that 404s. Private work is described, not linked.
 
 ## Content rules
@@ -364,3 +407,12 @@ the medium revealing itself rather than an arbitrary animation.
 - **Books.** Reading is his primary hobby and is the reason this form fits. It earns one
   sentence in The Brief and is the reason the editorial form fits. It does not get a "bookshelf"
   widget.
+- **Java and Spring Boot.** Java is a language he used before and is currently relearning;
+  Spring Boot is not yet a personal strength. Neither belongs in the stack line or in a
+  skills position that implies working depth. "Relearning" is the honest placement.
+- **Ownership.** MediPredict is the case that needs care. The `ml-microservice` repository
+  is entirely his; the Spring Boot backend and React frontend of the surrounding application
+  were written by the rest of the project team, and the git history of that repository shows
+  no commits from him. The page must say which side of that line each piece falls on, and
+  must never let "integrated with" drift into "built". The same rule applies to any future
+  project with a shared repository.

@@ -1,8 +1,9 @@
 /* The Record - all of the site's JavaScript.
  *
- * Two jobs, both progressive enhancement:
+ * Three jobs, all progressive enhancement:
  *   1. Theme toggle between Paper (light) and Press (dark).
  *   2. Tap-to-reveal on the portrait, because touch devices have no hover.
+ *   3. Marking the current section in the contents strip while scrolling.
  *
  * The page is fully readable with this file blocked. Nothing here renders
  * content; the FOUC guard that applies a stored theme before first paint is
@@ -68,6 +69,41 @@
       if (query.addEventListener) query.addEventListener('change', onChange);
       else if (query.addListener) query.addListener(onChange);
     }
+  }
+
+  /* -------------------------------------------------------------- contents */
+  /* Marks which section the reader is in. Without this the strip is still a
+     working set of anchors, which is why nothing here renders content. */
+  var marks = [].slice.call(document.querySelectorAll('.contents__list a[href^="#"]'));
+  if (marks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    var targets = [];
+    marks.forEach(function (link) {
+      var section = document.getElementById(link.getAttribute('href').slice(1));
+      if (section) {
+        byId[section.id] = link;
+        targets.push(section);
+      }
+    });
+
+    var visible = {};
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        visible[entry.target.id] = entry.isIntersecting;
+      });
+      var current = null;
+      targets.forEach(function (section) {
+        if (visible[section.id]) current = current || section.id;
+      });
+      marks.forEach(function (link) {
+        link.classList.remove('is-current');
+      });
+      if (current && byId[current]) byId[current].classList.add('is-current');
+    }, { rootMargin: '-60px 0px -55% 0px' });
+
+    targets.forEach(function (section) {
+      observer.observe(section);
+    });
   }
 
   /* -------------------------------------------------------------- portrait */
